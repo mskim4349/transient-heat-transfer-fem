@@ -1,0 +1,7 @@
+# Host-side requirements (the orchestrator that launches Docker workers).
+# The FEM solve itself runs inside the dolfinx/dolfinx:stable container, which
+# provides DOLFINx, gmsh, mpi4py, PETSc, etc. — you do NOT need those on the host.
+#
+# External (not pip): Docker Desktop / Docker Engine must be installed and running.
+numpy>=1.24
+h5py>=3.8

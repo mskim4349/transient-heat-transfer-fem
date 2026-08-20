@@ -1,0 +1,24 @@
+# Generated datasets / outputs
+outputs/
+*.h5
+*.xdmf
+*.h5.tmp
+temp_params/
+*.sta
+error_sample_*.log
+*_stdout.log
+*_w*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

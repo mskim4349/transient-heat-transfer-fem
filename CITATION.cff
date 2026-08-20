@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the software and the associated paper."
+title: "transient-heat-transfer-fem: FEM dataset generator for transient heat transfer with a moving heat source"
+authors:
+  - family-names: Kim
+    given-names: Myung-Sung
+    email: ms.kim@unist.ac.kr
+    affiliation: "Ulsan National Institute of Science and Technology (UNIST)"
+  - family-names: Chung
+    given-names: Hayoung
+    email: hychung@unist.ac.kr
+    affiliation: "Ulsan National Institute of Science and Technology (UNIST)"
+license: MIT
+type: software
+repository-code: "https://github.com/mskim4349/transient-heat-transfer-fem"
+keywords:
+  - finite element method
+  - FEniCSx
+  - dataset generation
+  - line heating
+  - transient heat transfer
+  - moving heat source
+preferred-citation:
+  type: article
+  title: "Label-Free Online Training of GNN Surrogates for Transient Heat Transfer with a Moving Heat Source"
+  authors:
+    - family-names: Kim
+      given-names: Myung-Sung
+    - family-names: Chung
+      given-names: Hayoung
+  year: 2026
+  journal: "Applied Thermal Engineering"
+  notes: "Under review. Volume, pages, and DOI will be added upon acceptance."
